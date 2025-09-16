@@ -1,5 +1,5 @@
 function HeroSection() {
-  return <div></div>;
+  return <div className="min-h-screen"></div>;
 }
 
 export default HeroSection;
